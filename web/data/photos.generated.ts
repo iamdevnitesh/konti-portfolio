@@ -150,6 +150,46 @@ export const galleryPhotos: Photo[] = [
     "order": 0
   },
   {
+    "slug": "konti-afterglow",
+    "filename": "konti-afterglow.jpg",
+    "src": "/photos/gallery/konti-afterglow.jpg",
+    "title": "Afterglow",
+    "caption": "Sleeping in the last of the light.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 1
+  },
+  {
+    "slug": "konti-afternoon-profile",
+    "filename": "konti-afternoon-profile.jpg",
+    "src": "/photos/gallery/konti-afternoon-profile.jpg",
+    "title": "Afternoon Profile",
+    "caption": "Sun on the stripes.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 2
+  },
+  {
     "slug": "konti-alert-on-the-couch",
     "filename": "konti-alert-on-the-couch.jpg",
     "src": "/photos/gallery/konti-alert-on-the-couch.jpg",
@@ -167,7 +207,147 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 1
+    "order": 3
+  },
+  {
+    "slug": "konti-amber",
+    "filename": "konti-amber.jpg",
+    "src": "/photos/gallery/konti-amber.jpg",
+    "title": "Amber",
+    "caption": "Half a face, full attention.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 4
+  },
+  {
+    "slug": "konti-approach",
+    "filename": "konti-approach.jpg",
+    "src": "/photos/gallery/konti-approach.jpg",
+    "title": "Approach",
+    "caption": "Coming in for inspection.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 5
+  },
+  {
+    "slug": "konti-bedside-stare",
+    "filename": "konti-bedside-stare.jpg",
+    "src": "/photos/gallery/konti-bedside-stare.jpg",
+    "title": "Bedside Stare",
+    "caption": "The night-shift supervisor.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 6
+  },
+  {
+    "slug": "konti-bedspread",
+    "filename": "konti-bedspread.jpg",
+    "src": "/photos/gallery/konti-bedspread.jpg",
+    "title": "Bedspread",
+    "caption": "Curled up at the foot of the bed.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 7
+  },
+  {
+    "slug": "konti-behind-the-curtain",
+    "filename": "konti-behind-the-curtain.jpg",
+    "src": "/photos/gallery/konti-behind-the-curtain.jpg",
+    "title": "Behind the Curtain",
+    "caption": "Peekaboo, but serious.",
+    "category": "Window",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 8
+  },
+  {
+    "slug": "konti-belly-up",
+    "filename": "konti-belly-up.jpg",
+    "src": "/photos/gallery/konti-belly-up.jpg",
+    "title": "Belly Up",
+    "caption": "Mid-wrestle with an invisible opponent.",
+    "category": "Play",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 9
+  },
+  {
+    "slug": "konti-big-yawn",
+    "filename": "konti-big-yawn.jpg",
+    "src": "/photos/gallery/konti-big-yawn.jpg",
+    "title": "Big Yawn",
+    "caption": "Every tooth on display.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 10
   },
   {
     "slug": "konti-black-and-white",
@@ -187,7 +367,207 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 2
+    "order": 11
+  },
+  {
+    "slug": "konti-blue-bell",
+    "filename": "konti-blue-bell.jpg",
+    "src": "/photos/gallery/konti-blue-bell.jpg",
+    "title": "Blue Bell",
+    "caption": "The bell gives him away.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 12
+  },
+  {
+    "slug": "konti-blue-collar",
+    "filename": "konti-blue-collar.jpg",
+    "src": "/photos/gallery/konti-blue-collar.jpg",
+    "title": "Blue Collar",
+    "caption": "Lying in wait on the bedspread.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 13
+  },
+  {
+    "slug": "konti-bottom-corner",
+    "filename": "konti-bottom-corner.jpg",
+    "src": "/photos/gallery/konti-bottom-corner.jpg",
+    "title": "Bottom Corner",
+    "caption": "Checking whether you're still there.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 14
+  },
+  {
+    "slug": "konti-bow-tie",
+    "filename": "konti-bow-tie.jpg",
+    "src": "/photos/gallery/konti-bow-tie.jpg",
+    "title": "Bow Tie",
+    "caption": "Dressed for the occasion.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 15
+  },
+  {
+    "slug": "konti-by-the-curtain",
+    "filename": "konti-by-the-curtain.jpg",
+    "src": "/photos/gallery/konti-by-the-curtain.jpg",
+    "title": "By the Curtain",
+    "caption": "Waiting for the light to change.",
+    "category": "Window",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 16
+  },
+  {
+    "slug": "konti-cable-inspector",
+    "filename": "konti-cable-inspector.jpg",
+    "src": "/photos/gallery/konti-cable-inspector.jpg",
+    "title": "Cable Inspector",
+    "caption": "Every wire is a suspect.",
+    "category": "Play",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 17
+  },
+  {
+    "slug": "konti-cheek-to-tile",
+    "filename": "konti-cheek-to-tile.jpg",
+    "src": "/photos/gallery/konti-cheek-to-tile.jpg",
+    "title": "Cheek to Tile",
+    "caption": "Pressing his face into the cold floor.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 18
+  },
+  {
+    "slug": "konti-cheek",
+    "filename": "konti-cheek.jpg",
+    "src": "/photos/gallery/konti-cheek.jpg",
+    "title": "Cheek",
+    "caption": "Squished against the sheets.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 19
+  },
+  {
+    "slug": "konti-chin-rest",
+    "filename": "konti-chin-rest.jpg",
+    "src": "/photos/gallery/konti-chin-rest.jpg",
+    "title": "Chin Rest",
+    "caption": "Chin on the blanket, out cold.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 20
+  },
+  {
+    "slug": "konti-chin-scratch",
+    "filename": "konti-chin-scratch.jpg",
+    "src": "/photos/gallery/konti-chin-scratch.jpg",
+    "title": "Chin Scratch",
+    "caption": "Eyes closed, approval granted.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 21
   },
   {
     "slug": "konti-close-calls",
@@ -207,7 +587,127 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 3
+    "order": 22
+  },
+  {
+    "slug": "konti-coiled",
+    "filename": "konti-coiled.jpg",
+    "src": "/photos/gallery/konti-coiled.jpg",
+    "title": "Coiled",
+    "caption": "A spiral of stripes.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 23
+  },
+  {
+    "slug": "konti-collar",
+    "filename": "konti-collar.jpg",
+    "src": "/photos/gallery/konti-collar.jpg",
+    "title": "Collar",
+    "caption": "New collar, same attitude.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 24
+  },
+  {
+    "slug": "konti-complaint-filed",
+    "filename": "konti-complaint-filed.jpg",
+    "src": "/photos/gallery/konti-complaint-filed.jpg",
+    "title": "Complaint Filed",
+    "caption": "Loudly, in magenta.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 25
+  },
+  {
+    "slug": "konti-composed",
+    "filename": "konti-composed.jpg",
+    "src": "/photos/gallery/konti-composed.jpg",
+    "title": "Composed",
+    "caption": "Neat, upright, slightly smug.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 26
+  },
+  {
+    "slug": "konti-contemplation",
+    "filename": "konti-contemplation.jpg",
+    "src": "/photos/gallery/konti-contemplation.jpg",
+    "title": "Contemplation",
+    "caption": "Lost in a thought.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 27
+  },
+  {
+    "slug": "konti-corner-light",
+    "filename": "konti-corner-light.jpg",
+    "src": "/photos/gallery/konti-corner-light.jpg",
+    "title": "Corner Light",
+    "caption": "Shadow and fur.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 28
   },
   {
     "slug": "konti-corner-peek",
@@ -227,7 +727,127 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 4
+    "order": 29
+  },
+  {
+    "slug": "konti-couch-sprawl",
+    "filename": "konti-couch-sprawl.jpg",
+    "src": "/photos/gallery/konti-couch-sprawl.jpg",
+    "title": "Couch Sprawl",
+    "caption": "Light falls; he doesn't move.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 30
+  },
+  {
+    "slug": "konti-crimson-nap",
+    "filename": "konti-crimson-nap.jpg",
+    "src": "/photos/gallery/konti-crimson-nap.jpg",
+    "title": "Crimson Nap",
+    "caption": "Lights low, cat lower.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 31
+  },
+  {
+    "slug": "konti-curtain-call",
+    "filename": "konti-curtain-call.jpg",
+    "src": "/photos/gallery/konti-curtain-call.jpg",
+    "title": "Curtain Call",
+    "caption": "Posed against the green drapes.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 32
+  },
+  {
+    "slug": "konti-cushion-close-up",
+    "filename": "konti-cushion-close-up.jpg",
+    "src": "/photos/gallery/konti-cushion-close-up.jpg",
+    "title": "Cushion Close-up",
+    "caption": "Wide awake and slightly suspicious.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 33
+  },
+  {
+    "slug": "konti-donut",
+    "filename": "konti-donut.jpg",
+    "src": "/photos/gallery/konti-donut.jpg",
+    "title": "Donut",
+    "caption": "Curled into a perfect circle.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 34
+  },
+  {
+    "slug": "konti-downcast",
+    "filename": "konti-downcast.jpg",
+    "src": "/photos/gallery/konti-downcast.jpg",
+    "title": "Downcast",
+    "caption": "Considering the floor.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 35
   },
   {
     "slug": "konti-downward-glance",
@@ -247,7 +867,287 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 5
+    "order": 36
+  },
+  {
+    "slug": "konti-dreaming",
+    "filename": "konti-dreaming.jpg",
+    "src": "/photos/gallery/konti-dreaming.jpg",
+    "title": "Dreaming",
+    "caption": "Somewhere far away.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 37
+  },
+  {
+    "slug": "konti-drowsy",
+    "filename": "konti-drowsy.jpg",
+    "src": "/photos/gallery/konti-drowsy.jpg",
+    "title": "Drowsy",
+    "caption": "Half asleep and fighting it.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 38
+  },
+  {
+    "slug": "konti-ember",
+    "filename": "konti-ember.jpg",
+    "src": "/photos/gallery/konti-ember.jpg",
+    "title": "Ember",
+    "caption": "Warm light, warmer cat.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 39
+  },
+  {
+    "slug": "konti-evening-window",
+    "filename": "konti-evening-window.jpg",
+    "src": "/photos/gallery/konti-evening-window.jpg",
+    "title": "Evening Window",
+    "caption": "Watching the street from the bed.",
+    "category": "Window",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 40
+  },
+  {
+    "slug": "konti-eye-level",
+    "filename": "konti-eye-level.jpg",
+    "src": "/photos/gallery/konti-eye-level.jpg",
+    "title": "Eye Level",
+    "caption": "Lying low, looking straight through you.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 41
+  },
+  {
+    "slug": "konti-fan-club",
+    "filename": "konti-fan-club.jpg",
+    "src": "/photos/gallery/konti-fan-club.jpg",
+    "title": "Fan Club",
+    "caption": "Watching the ceiling fan go round.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 42
+  },
+  {
+    "slug": "konti-first-week",
+    "filename": "konti-first-week.jpg",
+    "src": "/photos/gallery/konti-first-week.jpg",
+    "title": "First Week",
+    "caption": "Small, striped, and already in charge.",
+    "category": "Kitten",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 43
+  },
+  {
+    "slug": "konti-first-window",
+    "filename": "konti-first-window.jpg",
+    "src": "/photos/gallery/konti-first-window.jpg",
+    "title": "First Window",
+    "caption": "Learning the view, one bar at a time.",
+    "category": "Window",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 44
+  },
+  {
+    "slug": "konti-floor-curl",
+    "filename": "konti-floor-curl.jpg",
+    "src": "/photos/gallery/konti-floor-curl.jpg",
+    "title": "Floor Curl",
+    "caption": "A grey-and-white comma.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 45
+  },
+  {
+    "slug": "konti-floor-patrol",
+    "filename": "konti-floor-patrol.jpg",
+    "src": "/photos/gallery/konti-floor-patrol.jpg",
+    "title": "Floor Patrol",
+    "caption": "Tiles: cool. Mood: cooler.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 46
+  },
+  {
+    "slug": "konti-floral-sheets",
+    "filename": "konti-floral-sheets.jpg",
+    "src": "/photos/gallery/konti-floral-sheets.jpg",
+    "title": "Floral Sheets",
+    "caption": "Ears back, flowers below.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 47
+  },
+  {
+    "slug": "konti-front-row",
+    "filename": "konti-front-row.jpg",
+    "src": "/photos/gallery/konti-front-row.jpg",
+    "title": "Front Row",
+    "caption": "Dead centre, dead serious.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 48
+  },
+  {
+    "slug": "konti-fuchsia",
+    "filename": "konti-fuchsia.jpg",
+    "src": "/photos/gallery/konti-fuchsia.jpg",
+    "title": "Fuchsia",
+    "caption": "Big eyes, bright light.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 49
+  },
+  {
+    "slug": "konti-full-length",
+    "filename": "konti-full-length.jpg",
+    "src": "/photos/gallery/konti-full-length.jpg",
+    "title": "Full Length",
+    "caption": "Stretched across the duvet.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 50
   },
   {
     "slug": "konti-future-billionaire",
@@ -267,7 +1167,527 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 6
+    "order": 51
+  },
+  {
+    "slug": "konti-gallery-pose",
+    "filename": "konti-gallery-pose.jpg",
+    "src": "/photos/gallery/konti-gallery-pose.jpg",
+    "title": "Gallery Pose",
+    "caption": "Lounging like a statue.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 52
+  },
+  {
+    "slug": "konti-gaming-chair",
+    "filename": "konti-gaming-chair.jpg",
+    "src": "/photos/gallery/konti-gaming-chair.jpg",
+    "title": "Gaming Chair",
+    "caption": "Claimed the chair before the human sat down.",
+    "category": "Kitten",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 53
+  },
+  {
+    "slug": "konti-gold-on-tile",
+    "filename": "konti-gold-on-tile.jpg",
+    "src": "/photos/gallery/konti-gold-on-tile.jpg",
+    "title": "Gold on Tile",
+    "caption": "Those eyes against the white floor.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 54
+  },
+  {
+    "slug": "konti-golden-hour-indoors",
+    "filename": "konti-golden-hour-indoors.jpg",
+    "src": "/photos/gallery/konti-golden-hour-indoors.jpg",
+    "title": "Golden Hour Indoors",
+    "caption": "Collar, bell, glow.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 55
+  },
+  {
+    "slug": "konti-green-gold",
+    "filename": "konti-green-gold.jpg",
+    "src": "/photos/gallery/konti-green-gold.jpg",
+    "title": "Green Gold",
+    "caption": "Bright-eyed in the afternoon.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 56
+  },
+  {
+    "slug": "konti-head-on",
+    "filename": "konti-head-on.jpg",
+    "src": "/photos/gallery/konti-head-on.jpg",
+    "title": "Head-on",
+    "caption": "Ears up, chin level.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 57
+  },
+  {
+    "slug": "konti-heavy-lids",
+    "filename": "konti-heavy-lids.jpg",
+    "src": "/photos/gallery/konti-heavy-lids.jpg",
+    "title": "Heavy Lids",
+    "caption": "One more minute.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 58
+  },
+  {
+    "slug": "konti-held",
+    "filename": "konti-held.jpg",
+    "src": "/photos/gallery/konti-held.jpg",
+    "title": "Held",
+    "caption": "Tolerating affection, briefly.",
+    "category": "Kitten",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 59
+  },
+  {
+    "slug": "konti-lap-day",
+    "filename": "konti-lap-day.jpg",
+    "src": "/photos/gallery/konti-lap-day.jpg",
+    "title": "Lap Day",
+    "caption": "Heavy-lidded and staying put.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 60
+  },
+  {
+    "slug": "konti-lap-shift",
+    "filename": "konti-lap-shift.jpg",
+    "src": "/photos/gallery/konti-lap-shift.jpg",
+    "title": "Lap Shift",
+    "caption": "Clocked in for a nap.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 61
+  },
+  {
+    "slug": "konti-lavender-lounge",
+    "filename": "konti-lavender-lounge.jpg",
+    "src": "/photos/gallery/konti-lavender-lounge.jpg",
+    "title": "Lavender Lounge",
+    "caption": "Settling in.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 62
+  },
+  {
+    "slug": "konti-leaf-print",
+    "filename": "konti-leaf-print.jpg",
+    "src": "/photos/gallery/konti-leaf-print.jpg",
+    "title": "Leaf Print",
+    "caption": "Camouflage: questionable.",
+    "category": "Kitten",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 63
+  },
+  {
+    "slug": "konti-ledge-watch",
+    "filename": "konti-ledge-watch.jpg",
+    "src": "/photos/gallery/konti-ledge-watch.jpg",
+    "title": "Ledge Watch",
+    "caption": "Peering over the edge.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 64
+  },
+  {
+    "slug": "konti-lilac-doze",
+    "filename": "konti-lilac-doze.jpg",
+    "src": "/photos/gallery/konti-lilac-doze.jpg",
+    "title": "Lilac Doze",
+    "caption": "Drifting off.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 65
+  },
+  {
+    "slug": "konti-lilac",
+    "filename": "konti-lilac.jpg",
+    "src": "/photos/gallery/konti-lilac.jpg",
+    "title": "Lilac",
+    "caption": "Soft purple light, sharp stare.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 66
+  },
+  {
+    "slug": "konti-loaf-in-mono",
+    "filename": "konti-loaf-in-mono.jpg",
+    "src": "/photos/gallery/konti-loaf-in-mono.jpg",
+    "title": "Loaf in Mono",
+    "caption": "Paws tucked, ears alert.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 67
+  },
+  {
+    "slug": "konti-loaf-mode",
+    "filename": "konti-loaf-mode.jpg",
+    "src": "/photos/gallery/konti-loaf-mode.jpg",
+    "title": "Loaf Mode",
+    "caption": "Paws tucked, verdict pending.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 68
+  },
+  {
+    "slug": "konti-long-face",
+    "filename": "konti-long-face.jpg",
+    "src": "/photos/gallery/konti-long-face.jpg",
+    "title": "Long Face",
+    "caption": "Mild disapproval, beautifully lit.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 69
+  },
+  {
+    "slug": "konti-looking-down-on-you",
+    "filename": "konti-looking-down-on-you.jpg",
+    "src": "/photos/gallery/konti-looking-down-on-you.jpg",
+    "title": "Looking Down on You",
+    "caption": "Literally and otherwise.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 70
+  },
+  {
+    "slug": "konti-low-angle",
+    "filename": "konti-low-angle.jpg",
+    "src": "/photos/gallery/konti-low-angle.jpg",
+    "title": "Low Angle",
+    "caption": "Chin down, eyes up.",
+    "category": "Portrait",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 71
+  },
+  {
+    "slug": "konti-machine-loaf",
+    "filename": "konti-machine-loaf.jpg",
+    "src": "/photos/gallery/konti-machine-loaf.jpg",
+    "title": "Machine Loaf",
+    "caption": "Laundry day, his way.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 72
+  },
+  {
+    "slug": "konti-magenta-stretch",
+    "filename": "konti-magenta-stretch.jpg",
+    "src": "/photos/gallery/konti-magenta-stretch.jpg",
+    "title": "Magenta Stretch",
+    "caption": "Mid-stretch, mid-yawn.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 73
+  },
+  {
+    "slug": "konti-melted",
+    "filename": "konti-melted.jpg",
+    "src": "/photos/gallery/konti-melted.jpg",
+    "title": "Melted",
+    "caption": "Somewhere between nap and puddle.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 74
+  },
+  {
+    "slug": "konti-mid-step",
+    "filename": "konti-mid-step.jpg",
+    "src": "/photos/gallery/konti-mid-step.jpg",
+    "title": "Mid-step",
+    "caption": "Caught between here and there.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 75
+  },
+  {
+    "slug": "konti-mono-gaze",
+    "filename": "konti-mono-gaze.jpg",
+    "src": "/photos/gallery/konti-mono-gaze.jpg",
+    "title": "Mono Gaze",
+    "caption": "Every whisker, every stripe.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 76
+  },
+  {
+    "slug": "konti-mono-nap",
+    "filename": "konti-mono-nap.jpg",
+    "src": "/photos/gallery/konti-mono-nap.jpg",
+    "title": "Mono Nap",
+    "caption": "Curled tight in black and white.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 77
   },
   {
     "slug": "konti-nap-architecture",
@@ -287,7 +1707,527 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 7
+    "order": 78
+  },
+  {
+    "slug": "konti-neon-bed",
+    "filename": "konti-neon-bed.jpg",
+    "src": "/photos/gallery/konti-neon-bed.jpg",
+    "title": "Neon Bed",
+    "caption": "Sleeping in hot pink.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 79
+  },
+  {
+    "slug": "konti-nose-first",
+    "filename": "konti-nose-first.jpg",
+    "src": "/photos/gallery/konti-nose-first.jpg",
+    "title": "Nose First",
+    "caption": "Investigating the lens at point-blank range.",
+    "category": "Macro",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 80
+  },
+  {
+    "slug": "konti-nose-to-lens",
+    "filename": "konti-nose-to-lens.jpg",
+    "src": "/photos/gallery/konti-nose-to-lens.jpg",
+    "title": "Nose to Lens",
+    "caption": "Too close for comfort — his, not yours.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 81
+  },
+  {
+    "slug": "konti-over-the-shoulder",
+    "filename": "konti-over-the-shoulder.jpg",
+    "src": "/photos/gallery/konti-over-the-shoulder.jpg",
+    "title": "Over the Shoulder",
+    "caption": "A backward glance, a stripy tail.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 82
+  },
+  {
+    "slug": "konti-paw-care",
+    "filename": "konti-paw-care.jpg",
+    "src": "/photos/gallery/konti-paw-care.jpg",
+    "title": "Paw Care",
+    "caption": "Grooming is a full-time job.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 83
+  },
+  {
+    "slug": "konti-paws-folded",
+    "filename": "konti-paws-folded.jpg",
+    "src": "/photos/gallery/konti-paws-folded.jpg",
+    "title": "Paws Folded",
+    "caption": "One paw tucked, one paw out.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 84
+  },
+  {
+    "slug": "konti-pillow-fort",
+    "filename": "konti-pillow-fort.jpg",
+    "src": "/photos/gallery/konti-pillow-fort.jpg",
+    "title": "Pillow Fort",
+    "caption": "Guarding the cushions.",
+    "category": "Kitten",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 85
+  },
+  {
+    "slug": "konti-pillow-nap",
+    "filename": "konti-pillow-nap.jpg",
+    "src": "/photos/gallery/konti-pillow-nap.jpg",
+    "title": "Pillow Nap",
+    "caption": "Face down in the softest spot.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 86
+  },
+  {
+    "slug": "konti-pillow-talk",
+    "filename": "konti-pillow-talk.jpg",
+    "src": "/photos/gallery/konti-pillow-talk.jpg",
+    "title": "Pillow Talk",
+    "caption": "Propped up and listening.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 87
+  },
+  {
+    "slug": "konti-pink-slumber",
+    "filename": "konti-pink-slumber.jpg",
+    "src": "/photos/gallery/konti-pink-slumber.jpg",
+    "title": "Pink Slumber",
+    "caption": "Out like a light — a pink one.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 88
+  },
+  {
+    "slug": "konti-pink-throne",
+    "filename": "konti-pink-throne.jpg",
+    "src": "/photos/gallery/konti-pink-throne.jpg",
+    "title": "Pink Throne",
+    "caption": "Seated, sullen, glowing.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 89
+  },
+  {
+    "slug": "konti-pounce",
+    "filename": "konti-pounce.jpg",
+    "src": "/photos/gallery/konti-pounce.jpg",
+    "title": "Pounce",
+    "caption": "Too fast for the shutter.",
+    "category": "Play",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 90
+  },
+  {
+    "slug": "konti-profile-in-grey",
+    "filename": "konti-profile-in-grey.jpg",
+    "src": "/photos/gallery/konti-profile-in-grey.jpg",
+    "title": "Profile in Grey",
+    "caption": "Ears tilted toward something you can't hear.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 91
+  },
+  {
+    "slug": "konti-purple-bed",
+    "filename": "konti-purple-bed.jpg",
+    "src": "/photos/gallery/konti-purple-bed.jpg",
+    "title": "Purple Bed",
+    "caption": "A small king on a violet bed.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 92
+  },
+  {
+    "slug": "konti-red-blanket",
+    "filename": "konti-red-blanket.jpg",
+    "src": "/photos/gallery/konti-red-blanket.jpg",
+    "title": "Red Blanket",
+    "caption": "Buried in red.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 93
+  },
+  {
+    "slug": "konti-red-coil",
+    "filename": "konti-red-coil.jpg",
+    "src": "/photos/gallery/konti-red-coil.jpg",
+    "title": "Red Coil",
+    "caption": "Wound up tight and fast asleep.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 94
+  },
+  {
+    "slug": "konti-red-room",
+    "filename": "konti-red-room.jpg",
+    "src": "/photos/gallery/konti-red-room.jpg",
+    "title": "Red Room",
+    "caption": "A portrait in crimson.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 95
+  },
+  {
+    "slug": "konti-rose-light",
+    "filename": "konti-rose-light.jpg",
+    "src": "/photos/gallery/konti-rose-light.jpg",
+    "title": "Rose Light",
+    "caption": "Lounging in the glow.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 96
+  },
+  {
+    "slug": "konti-rug-lounge",
+    "filename": "konti-rug-lounge.jpg",
+    "src": "/photos/gallery/konti-rug-lounge.jpg",
+    "title": "Rug Lounge",
+    "caption": "Sprawled across the pattern.",
+    "category": "Play",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 97
+  },
+  {
+    "slug": "konti-rug-roll",
+    "filename": "konti-rug-roll.jpg",
+    "src": "/photos/gallery/konti-rug-roll.jpg",
+    "title": "Rug Roll",
+    "caption": "Belly up on the patterned rug.",
+    "category": "Play",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 98
+  },
+  {
+    "slug": "konti-seafoam",
+    "filename": "konti-seafoam.jpg",
+    "src": "/photos/gallery/konti-seafoam.jpg",
+    "title": "Seafoam",
+    "caption": "Cool light, cool cat.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 99
+  },
+  {
+    "slug": "konti-sentinel",
+    "filename": "konti-sentinel.jpg",
+    "src": "/photos/gallery/konti-sentinel.jpg",
+    "title": "Sentinel",
+    "caption": "Upright, unblinking.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 100
+  },
+  {
+    "slug": "konti-shin-nap",
+    "filename": "konti-shin-nap.jpg",
+    "src": "/photos/gallery/konti-shin-nap.jpg",
+    "title": "Shin Nap",
+    "caption": "Upside down between the knees.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 101
+  },
+  {
+    "slug": "konti-side-glance",
+    "filename": "konti-side-glance.jpg",
+    "src": "/photos/gallery/konti-side-glance.jpg",
+    "title": "Side Glance",
+    "caption": "Half turned, fully judging.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 102
+  },
+  {
+    "slug": "konti-sidelong",
+    "filename": "konti-sidelong.jpg",
+    "src": "/photos/gallery/konti-sidelong.jpg",
+    "title": "Sidelong",
+    "caption": "Something caught his eye.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 103
+  },
+  {
+    "slug": "konti-sideways",
+    "filename": "konti-sideways.jpg",
+    "src": "/photos/gallery/konti-sideways.jpg",
+    "title": "Sideways",
+    "caption": "Everything looks better from here.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 104
   },
   {
     "slug": "konti-sleep",
@@ -307,7 +2247,287 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 8
+    "order": 105
+  },
+  {
+    "slug": "konti-small-in-a-big-room",
+    "filename": "konti-small-in-a-big-room.jpg",
+    "src": "/photos/gallery/konti-small-in-a-big-room.jpg",
+    "title": "Small in a Big Room",
+    "caption": "Sitting by the TV like he owns it.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 106
+  },
+  {
+    "slug": "konti-sniff-test",
+    "filename": "konti-sniff-test.jpg",
+    "src": "/photos/gallery/konti-sniff-test.jpg",
+    "title": "Sniff Test",
+    "caption": "Inspecting something on the floor.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 107
+  },
+  {
+    "slug": "konti-snow-bib",
+    "filename": "konti-snow-bib.jpg",
+    "src": "/photos/gallery/konti-snow-bib.jpg",
+    "title": "Snow Bib",
+    "caption": "The white bib, the green eyes.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 108
+  },
+  {
+    "slug": "konti-soft-focus",
+    "filename": "konti-soft-focus.jpg",
+    "src": "/photos/gallery/konti-soft-focus.jpg",
+    "title": "Soft Focus",
+    "caption": "Eyes shut, whiskers on duty.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 109
+  },
+  {
+    "slug": "konti-spooning",
+    "filename": "konti-spooning.jpg",
+    "src": "/photos/gallery/konti-spooning.jpg",
+    "title": "Spooning",
+    "caption": "Paws stretched, deeply asleep.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 110
+  },
+  {
+    "slug": "konti-squint",
+    "filename": "konti-squint.jpg",
+    "src": "/photos/gallery/konti-squint.jpg",
+    "title": "Squint",
+    "caption": "Eyes narrowed in judgement.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 111
+  },
+  {
+    "slug": "konti-standing-order",
+    "filename": "konti-standing-order.jpg",
+    "src": "/photos/gallery/konti-standing-order.jpg",
+    "title": "Standing Order",
+    "caption": "Paws together, posture perfect.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 112
+  },
+  {
+    "slug": "konti-stretch-out",
+    "filename": "konti-stretch-out.jpg",
+    "src": "/photos/gallery/konti-stretch-out.jpg",
+    "title": "Stretch Out",
+    "caption": "Taking up as much floor as possible.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 113
+  },
+  {
+    "slug": "konti-swaddled",
+    "filename": "konti-swaddled.jpg",
+    "src": "/photos/gallery/konti-swaddled.jpg",
+    "title": "Swaddled",
+    "caption": "Tucked in, monochrome.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 114
+  },
+  {
+    "slug": "konti-switched-off",
+    "filename": "konti-switched-off.jpg",
+    "src": "/photos/gallery/konti-switched-off.jpg",
+    "title": "Switched Off",
+    "caption": "Completely, utterly asleep.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 115
+  },
+  {
+    "slug": "konti-tangerine",
+    "filename": "konti-tangerine.jpg",
+    "src": "/photos/gallery/konti-tangerine.jpg",
+    "title": "Tangerine",
+    "caption": "Lounging in orange light.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 116
+  },
+  {
+    "slug": "konti-the-interview",
+    "filename": "konti-the-interview.jpg",
+    "src": "/photos/gallery/konti-the-interview.jpg",
+    "title": "The Interview",
+    "caption": "Ready for questions. Not answering any.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 117
+  },
+  {
+    "slug": "konti-the-iris",
+    "filename": "konti-the-iris.jpg",
+    "src": "/photos/gallery/konti-the-iris.jpg",
+    "title": "The Iris",
+    "caption": "A whole world, reflected.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 118
+  },
+  {
+    "slug": "konti-the-orange-mouse",
+    "filename": "konti-the-orange-mouse.jpg",
+    "src": "/photos/gallery/konti-the-orange-mouse.jpg",
+    "title": "The Orange Mouse",
+    "caption": "Prey secured.",
+    "category": "Play",
+    "date": "2025",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 119
   },
   {
     "slug": "konti-throne",
@@ -327,7 +2547,267 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 9
+    "order": 120
+  },
+  {
+    "slug": "konti-through-the-blinds",
+    "filename": "konti-through-the-blinds.jpg",
+    "src": "/photos/gallery/konti-through-the-blinds.jpg",
+    "title": "Through the Blinds",
+    "caption": "Striped light, striped cat.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 121
+  },
+  {
+    "slug": "konti-toe-bean-maintenance",
+    "filename": "konti-toe-bean-maintenance.jpg",
+    "src": "/photos/gallery/konti-toe-bean-maintenance.jpg",
+    "title": "Toe Bean Maintenance",
+    "caption": "Nibbling between the toes.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 122
+  },
+  {
+    "slug": "konti-top-shelf",
+    "filename": "konti-top-shelf.jpg",
+    "src": "/photos/gallery/konti-top-shelf.jpg",
+    "title": "Top Shelf",
+    "caption": "Higher ground, as usual.",
+    "category": "Kitten",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 123
+  },
+  {
+    "slug": "konti-topsy-turvy",
+    "filename": "konti-topsy-turvy.jpg",
+    "src": "/photos/gallery/konti-topsy-turvy.jpg",
+    "title": "Topsy-turvy",
+    "caption": "Head on the floor, paws in the air.",
+    "category": "Play",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 124
+  },
+  {
+    "slug": "konti-twist",
+    "filename": "konti-twist.jpg",
+    "src": "/photos/gallery/konti-twist.jpg",
+    "title": "Twist",
+    "caption": "Folded into an impossible shape.",
+    "category": "Play",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 125
+  },
+  {
+    "slug": "konti-ultraviolet",
+    "filename": "konti-ultraviolet.jpg",
+    "src": "/photos/gallery/konti-ultraviolet.jpg",
+    "title": "Ultraviolet",
+    "caption": "Grooming under the blacklight.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 126
+  },
+  {
+    "slug": "konti-under-the-red-lamp",
+    "filename": "konti-under-the-red-lamp.jpg",
+    "src": "/photos/gallery/konti-under-the-red-lamp.jpg",
+    "title": "Under the Red Lamp",
+    "caption": "Bedtime glow.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 127
+  },
+  {
+    "slug": "konti-up-there",
+    "filename": "konti-up-there.jpg",
+    "src": "/photos/gallery/konti-up-there.jpg",
+    "title": "Up There",
+    "caption": "Something on the ceiling deserves attention.",
+    "category": "Portrait",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 128
+  },
+  {
+    "slug": "konti-upside-down",
+    "filename": "konti-upside-down.jpg",
+    "src": "/photos/gallery/konti-upside-down.jpg",
+    "title": "Upside Down",
+    "caption": "The world, flipped.",
+    "category": "Macro",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 129
+  },
+  {
+    "slug": "konti-violet-hour",
+    "filename": "konti-violet-hour.jpg",
+    "src": "/photos/gallery/konti-violet-hour.jpg",
+    "title": "Violet Hour",
+    "caption": "Bathed in purple, unimpressed.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 130
+  },
+  {
+    "slug": "konti-warm-close-up",
+    "filename": "konti-warm-close-up.jpg",
+    "src": "/photos/gallery/konti-warm-close-up.jpg",
+    "title": "Warm Close-up",
+    "caption": "Eyes shut, whiskers glowing.",
+    "category": "Neon",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 131
+  },
+  {
+    "slug": "konti-warm-spot",
+    "filename": "konti-warm-spot.jpg",
+    "src": "/photos/gallery/konti-warm-spot.jpg",
+    "title": "Warm Spot",
+    "caption": "Found the warmest appliance in the house.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 132
+  },
+  {
+    "slug": "konti-wash-cycle",
+    "filename": "konti-wash-cycle.jpg",
+    "src": "/photos/gallery/konti-wash-cycle.jpg",
+    "title": "Wash Cycle",
+    "caption": "Grooming on top of the washer.",
+    "category": "Mood",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 133
   },
   {
     "slug": "konti-wide-eyes",
@@ -347,7 +2827,27 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 10
+    "order": 134
+  },
+  {
+    "slug": "konti-window-edge",
+    "filename": "konti-window-edge.jpg",
+    "src": "/photos/gallery/konti-window-edge.jpg",
+    "title": "Window Edge",
+    "caption": "Peeking past the sofa at the view.",
+    "category": "Window",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 135
   },
   {
     "slug": "konti-yawn-image",
@@ -367,7 +2867,27 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 11
+    "order": 136
+  },
+  {
+    "slug": "konti-yellow-blanket",
+    "filename": "konti-yellow-blanket.jpg",
+    "src": "/photos/gallery/konti-yellow-blanket.jpg",
+    "title": "Yellow Blanket",
+    "caption": "Sunlit and sinking.",
+    "category": "Sleep",
+    "date": "2026",
+    "featured": false,
+    "text": {
+      "position": {
+        "x": "8%",
+        "y": "82%"
+      },
+      "align": "left",
+      "color": "#f2f2f2"
+    },
+    "section": "gallery",
+    "order": 137
   },
   {
     "slug": "looking-skyward",
@@ -387,7 +2907,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 12
+    "order": 138
   },
   {
     "slug": "paws-up-dream-bw",
@@ -407,7 +2927,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 13
+    "order": 139
   },
   {
     "slug": "paws-up-dream",
@@ -427,7 +2947,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 14
+    "order": 140
   },
   {
     "slug": "regal-side-profile",
@@ -447,7 +2967,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 15
+    "order": 141
   },
   {
     "slug": "side-eye-portrait",
@@ -467,7 +2987,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 16
+    "order": 142
   },
   {
     "slug": "sleepy-smile-bw",
@@ -487,7 +3007,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 17
+    "order": 143
   },
   {
     "slug": "sleepy-smile",
@@ -507,7 +3027,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 18
+    "order": 144
   },
   {
     "slug": "sunglasses-cat",
@@ -527,7 +3047,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 19
+    "order": 145
   },
   {
     "slug": "tall-watch-window",
@@ -547,7 +3067,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 20
+    "order": 146
   },
   {
     "slug": "upside-down-face",
@@ -567,7 +3087,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 21
+    "order": 147
   },
   {
     "slug": "window-glance-back",
@@ -587,7 +3107,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 22
+    "order": 148
   },
   {
     "slug": "window-profile-silhouette",
@@ -607,7 +3127,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 23
+    "order": 149
   },
   {
     "slug": "window-stretch-silhouette",
@@ -627,7 +3147,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 24
+    "order": 150
   },
   {
     "slug": "window-watcher-kitten",
@@ -647,7 +3167,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 25
+    "order": 151
   },
   {
     "slug": "windowsill-profile",
@@ -667,7 +3187,7 @@ export const galleryPhotos: Photo[] = [
       "color": "#f2f2f2"
     },
     "section": "gallery",
-    "order": 26
+    "order": 152
   }
 ];
 

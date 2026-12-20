@@ -20,7 +20,7 @@ export default function GalleryPage() {
           navigate, esc to close.
         </p>
         <p className="mt-3 max-w-md text-[11px] uppercase tracking-[0.22em] text-muted/80">
-          All photographs upscaled with AI — contents unaltered.
+          Some photographs upscaled with AI — contents unaltered.
         </p>
       </Reveal>
 
